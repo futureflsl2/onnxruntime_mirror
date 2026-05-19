@@ -12,6 +12,91 @@ onnxruntime-linux-x64-gpu表示linux x64系统使用gpu版本onnxruntime C++库�
 onnxruntime-linux-x64表示linux x64系统使用cpu版本onnxruntime C++库，只支持cpu推理<br>
 如果您只想要静态库版本，请打开onnxruntime_static_lib.md文件查看并下载<br>
 以下是汇总： <br>
+onnxruntime-1.26.0版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.26.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwZQ==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.26.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyZg==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.26.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxybQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.26.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pag==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.26.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxZQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.26.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwbA==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.25.1版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.25.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwZg==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.25.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyZw==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.25.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pZA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.25.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1paw==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.25.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxZg==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.25.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwbQ==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.25.0版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.25.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwZw==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.25.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyaA==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.25.0.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pZQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.25.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pbA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.25.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxZw==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.25.0.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxZA==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.24.4版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.24.4.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwaA==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.24.4.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyaQ==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.24.4.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pZg==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.24.4.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pbQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.24.4.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxbQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.24.4.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxaA==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.24.3版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.24.3.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwaQ==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.24.3.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyag==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.24.3.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1pZw==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.24.3.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1qZA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.24.3.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxbA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.24.3.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxaQ==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.24.2版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.24.2.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwag==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.24.2.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyaw==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.24.2.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1paQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.24.2.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1qZQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.24.2.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyZA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.24.2.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxag==">下载</a></td></tr>
+</tbody>
+</table>
+onnxruntime-1.24.1版本下载列表:
+<table>
+<thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
+<tbody>
+<tr><td>onnxruntime-linux-x64-1.24.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwaw==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu-1.24.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJxybA==">下载</a></td></tr>
+<tr><td>onnxruntime-linux-x64-gpu_cuda13-1.24.1.tgz</td><td><a href="https://mbd.pub/o/bread/YZaTlJ1paA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-1.24.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxwZA==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu-1.24.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxyZQ==">下载</a></td></tr>
+<tr><td>onnxruntime-win-x64-gpu_cuda13-1.24.1.zip</td><td><a href="https://mbd.pub/o/bread/YZaTlJxxaw==">下载</a></td></tr>
+</tbody>
+</table>
+
 onnxruntime-1.23.2版本下载列表:
 <table>
 <thead><tr><th>版本名称</th><th>下载地址</th></tr></thead>
